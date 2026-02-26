@@ -1,0 +1,28 @@
+# style-context.yaml - 分段任务风格持久化模板
+# 第一批完成后创建此文件，后续批次读取保持一致
+
+project: your-project-name
+created: 2026-02-25
+
+style:
+  name: style-name
+  description: "风格描述"
+  
+  colors:
+    primary: "#XXXXXX"
+    background: "#XXXXXX"
+    
+  elements:
+    - "元素1"
+    - "元素2"
+    
+  avoid:
+    - "避免1"
+    - "避免2"
+
+prompt_template: |
+  [完整的 prompt 模板放这里]
+
+existing_outputs:
+  file1.png: "描述"
+  file2.md: "描述"
